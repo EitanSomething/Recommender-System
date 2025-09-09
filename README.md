@@ -83,7 +83,6 @@ The project requires the following Python libraries:
 - `numpy` - Numerical computing
 - `matplotlib` - Data visualization
 - `scikit-learn` - Machine learning utilities
-- `random` - Random number generation
 
 ## Usage
 
